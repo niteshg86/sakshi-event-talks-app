@@ -1,0 +1,158 @@
+body {
+    font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #2c3e50;
+    color: #ffffff;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin-bottom: 0.5rem;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+main {
+    flex-grow: 1;
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.controls {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+#categorySearch {
+    padding: 0.8rem 1rem;
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+#categorySearch::placeholder {
+    color: #999;
+}
+
+.schedule-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.talk-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    padding: 1.5rem;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    cursor: pointer;
+    border-left: 5px solid #3498db; /* Accent color */
+}
+
+.talk-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.talk-card.lunch-break {
+    border-left-color: #e67e22; /* Orange accent for lunch */
+    background-color: #fff3e0;
+}
+
+.talk-time {
+    font-size: 0.9rem;
+    color: #7f8c8d;
+    margin-bottom: 0.75rem;
+    font-weight: bold;
+}
+
+.talk-title {
+    font-size: 1.6rem;
+    color: #2c3e50;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.talk-speakers {
+    font-size: 1rem;
+    color: #34495e;
+    margin-bottom: 0.75rem;
+}
+
+.talk-categories {
+    margin-bottom: 1rem;
+}
+
+.category-tag {
+    display: inline-block;
+    background-color: #e0f2f7; /* Light blue */
+    color: #2980b9;
+    padding: 0.3em 0.7em;
+    border-radius: 3px;
+    font-size: 0.8em;
+    margin-right: 0.5em;
+    margin-bottom: 0.5em;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.talk-description {
+    font-size: 0.95rem;
+    color: #555;
+    margin-top: 1rem;
+    border-top: 1px solid #eee;
+    padding-top: 1rem;
+    display: none; /* Hidden by default */
+}
+
+.talk-card.expanded .talk-description {
+    display: block;
+}
+
+footer {
+    background-color: #2c3e50;
+    color: #ffffff;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    margin-top: auto; /* Pushes footer to the bottom */
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+    .schedule-container {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+
+    header h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .schedule-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

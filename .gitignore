@@ -1,0 +1,13 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Generated files
+index.html
+
+# IDEs and other
+.DS_Store
+.vscode/
+.env
